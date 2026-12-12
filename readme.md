@@ -14,6 +14,8 @@ The discovered clusters are also compared with known PAM50 molecular subtypes in
 
 ## Dataset
 
+[TCGA BRCA HiSeq – Gene Expression with PAM50 Subtypes](https://huggingface.co/datasets/rtemis/tcga-brca-hiseq)
+
 - 844 breast cancer samples
 - More than 20,000 gene expression features
 - Clinical metadata, including ER status, PR status, HER2 status and PAM50 subtype
