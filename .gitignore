@@ -1,14 +1,3 @@
 # =========================
 # Data files
 # =========================
-
-# Do not upload large datasets to GitHub
-data_raw/
-data/
-*.parquet
-*.csv
-*.xlsx
-
-# =========================
-# Python
-# =========================
